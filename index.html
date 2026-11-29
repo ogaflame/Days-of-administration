@@ -60,6 +60,11 @@ input[type=range]::-webkit-slider-thumb{appearance:none;width:4px;height:44px;ma
 input[type=range]::-moz-range-track{height:16px;border-radius:8px;background:var(--secondary-c)}
 input[type=range]::-moz-range-progress{height:16px;border-radius:8px;background:var(--primary)}
 input[type=range]::-moz-range-thumb{width:4px;height:44px;border:0;border-radius:2px;background:var(--primary)}
+input[type=range]::-webkit-slider-thumb{width:26px;height:36px;margin-top:-10px;border-radius:13px;background:var(--primary) center/18px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E");box-shadow:0 0 0 4px var(--surface)}
+input[type=range]::-moz-range-thumb{width:26px;height:36px;border-radius:13px;background:var(--primary) center/18px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E")}
+[data-theme=dark] input[type=range]::-webkit-slider-thumb{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23381e72' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E")}
+[data-theme=dark] input[type=range]::-moz-range-thumb{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23381e72' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E")}
+.rangehint{margin:2px 0 0;font-size:12px;color:var(--on-variant);text-align:center}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .chips button{height:32px;padding:0 16px;border:1px solid var(--outline-v);border-radius:8px;color:var(--on-variant)}
 .chips .on{border-color:transparent;background:var(--secondary-c);color:var(--on-secondary-c)}
@@ -115,6 +120,8 @@ input[type=range]::-moz-range-thumb{width:4px;height:44px;border:0;border-radius
 [data-design=apple] input[type=range]::-moz-range-track{height:4px;background:var(--fill)}
 [data-design=apple] input[type=range]::-moz-range-progress{height:4px}
 [data-design=apple] input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;box-shadow:0 3px 8px #00000040}
+[data-design=apple] input[type=range]::-webkit-slider-thumb{background:#fff center/14px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e8e93' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E")}
+[data-design=apple] input[type=range]::-moz-range-thumb{background:#fff center/14px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238e8e93' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-5 6 5 6M15 6l5 6-5 6'/%3E%3C/svg%3E")}
 [data-design=apple] .chips button{border:0;border-radius:16px;background:var(--fill);color:var(--primary);padding:0 12px;font-size:15px}
 [data-design=apple] .chips .on{background:var(--primary);color:#fff}
 [data-design=apple] #result{border-radius:12px}
@@ -192,6 +199,7 @@ input[type=range]::-moz-range-thumb{width:4px;height:44px;border:0;border-radius
         <label class="field"><span>日数</span><input type="number" id="days" min="1" max="999" value="3" inputmode="numeric"></label>
         <input type="range" id="range" min="1" max="90" value="3" aria-label="処方日数">
       </div>
+      <p class="rangehint">◀ スライダーを左右に動かして日数を調整 ▶</p>
       <div class="chips" id="quick"></div>
     </div>
   </section>
