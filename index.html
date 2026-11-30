@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>投与日数計算</title>
+<title>投与日数計算｜いつ飲み始めると、いつまでになるのか？</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Nunito:wght@400;500;700&family=Zen+Maru+Gothic:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light;
@@ -18,7 +18,7 @@
 body{margin:0;background:var(--page);color:var(--on-surface);font:400 14px/20px Roboto,"Noto Sans JP",system-ui,"Hiragino Sans","Yu Gothic UI",sans-serif}
 header{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px;min-height:64px;padding:8px 16px 8px 24px;background:var(--container)}
 h1{flex:1;margin:0;font-size:22px;line-height:28px;font-weight:400}
-h1{white-space:nowrap}
+h1{font-size:18px;line-height:24px;font-weight:700}h1 span{display:block;white-space:nowrap}h1 small{display:block;margin-top:2px;font-size:12px;line-height:16px;font-weight:400;color:var(--on-variant)}
 #todayText{font-size:12px;color:var(--on-variant);text-align:right}
 main{max-width:960px;margin:auto;padding:16px;display:grid;gap:16px;align-items:start;grid-template-columns:minmax(0,1fr)}
 @media(min-width:840px){main{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:24px;gap:24px}#settings{grid-row:span 2}}
@@ -94,7 +94,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:36px;border-radius:13px;ba
  --cell:#1c1c1e;--fill:#7676803d;--seg:#636366;--page:#000;--card:#1c1c1e;--field:#1c1c1e}
 [data-design=apple] body{font:400 17px/22px -apple-system,BlinkMacSystemFont,"SF Pro Text","Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif;-webkit-font-smoothing:antialiased}
 [data-design=apple] header{backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:.5px solid var(--outline-v)}
-[data-design=apple] h1{font-size:28px;line-height:34px;font-weight:700}
+[data-design=apple] h1{font-size:20px;line-height:26px;font-weight:700}
 [data-design=apple] h2{font-size:17px;font-weight:600}
 [data-design=apple] button::after{display:none}
 [data-design=apple] button:active{opacity:.5}
@@ -182,7 +182,7 @@ input[type=range]::-moz-range-thumb{width:26px;height:36px;border-radius:13px;ba
 </head>
 <body>
 <header>
-  <h1>投与日数計算</h1>
+  <h1><span>いつ飲み始めると</span><span>いつまでになるのか？</span><small>往診時にすぐ答えないといけないプレッシャーからの解放のために。</small></h1>
   <div id="todayText"></div>
   <div class="segmented" id="design" role="group" aria-label="デザインの切り替え"></div>
   <button class="modebtn" id="mode" type="button" aria-label="ライトモードとダークモードを切り替える" title="ライト／ダーク切り替え"><svg class="ic-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ic-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><span id="modeLabel">ダーク</span></button>
